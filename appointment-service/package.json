@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "main": "api/index.js",
   "scripts": {
-    "dev": "vercel dev --listen 4002"
+    "dev": "node api/index.js",
+    "vercel:dev": "vercel dev --listen 4002"
   },
   "dependencies": {
     "express": "^4.18.2",
